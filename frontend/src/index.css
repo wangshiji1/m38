@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background-color: #f0f2f5;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.ant-layout {
+  min-height: 100vh;
+}
+
+.site-layout-background {
+  background: #fff;
+}
+
+.logo {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.page-header {
+  padding: 24px;
+  background: #fff;
+  margin-bottom: 24px;
+}
+
+.stat-card {
+  text-align: center;
+  padding: 24px;
+}
+
+.upload-area {
+  border: 2px dashed #1890ff;
+  border-radius: 8px;
+  padding: 40px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.upload-area:hover {
+  border-color: #40a9ff;
+  background-color: #e6f7ff;
+}
+
+.risk-high {
+  color: #ff4d4f;
+  font-weight: bold;
+}
+
+.risk-medium {
+  color: #faad14;
+  font-weight: bold;
+}
+
+.risk-low {
+  color: #52c41a;
+  font-weight: bold;
+}
+
+.similarity-bar {
+  height: 8px;
+  border-radius: 4px;
+  background: #f0f0f0;
+  overflow: hidden;
+}
+
+.similarity-bar-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.3s;
+}
+
+.similarity-high {
+  background: linear-gradient(90deg, #ff4d4f, #ff7875);
+}
+
+.similarity-medium {
+  background: linear-gradient(90deg, #faad14, #ffc53d);
+}
+
+.similarity-low {
+  background: linear-gradient(90deg, #52c41a, #73d13d);
+}
+
+.patent-card {
+  transition: all 0.3s;
+}
+
+.patent-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.search-result-item {
+  padding: 16px;
+  border-bottom: 1px solid #f0f0f0;
+  transition: background-color 0.2s;
+}
+
+.search-result-item:hover {
+  background-color: #fafafa;
+}
+
+.comparison-matrix-cell {
+  text-align: center;
+  padding: 12px 8px;
+  font-weight: 500;
+}
+
+.matrix-high {
+  background-color: #fff1f0;
+  color: #ff4d4f;
+}
+
+.matrix-medium {
+  background-color: #fffbe6;
+  color: #faad14;
+}
+
+.matrix-low {
+  background-color: #f6ffed;
+  color: #52c41a;
+}
